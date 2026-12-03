@@ -10,5 +10,6 @@
     "webServerMcpPath": "/mcp",
     "input": "./input_schema.json",
     "dockerfile": "../Dockerfile",
-    "readme": "../README.md"
+    "readme": "../README.md",
+    "outputSchema": "./output_schema.json"
 }
