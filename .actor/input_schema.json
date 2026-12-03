@@ -1,0 +1,8 @@
+{
+    "title": "PostOnce MCP",
+    "description": "This Actor runs in Standby mode as an MCP server. Send your PostOnce API key with each MCP connection in the x-postonce-api-key header. Nothing needs to be set here.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {},
+    "required": []
+}

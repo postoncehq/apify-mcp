@@ -1,0 +1,14 @@
+{
+    "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+    "actorSpecification": 1,
+    "name": "postonce-mcp",
+    "title": "PostOnce MCP: crosspost and autopost to every social network",
+    "description": "Crosspost and autopost from Claude, Cursor or any MCP client: one request publishes native posts to Instagram, TikTok, YouTube, LinkedIn, X, Facebook, Threads, Bluesky and Pinterest. Bring your own PostOnce API key.",
+    "version": "1.0",
+    "buildTag": "latest",
+    "usesStandbyMode": true,
+    "webServerMcpPath": "/mcp",
+    "input": "./input_schema.json",
+    "dockerfile": "../Dockerfile",
+    "readme": "../README.md"
+}
